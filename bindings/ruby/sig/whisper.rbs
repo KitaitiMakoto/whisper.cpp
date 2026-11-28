@@ -627,9 +627,8 @@ module Whisper
 
     # Control logging output. The default behavior is to print to stderr.
     #
-    def self.log_set: (nil, Object? user_data) -> nil
-                    | (^(Integer level, String message, Object user_data) -> void, Object? user_data) -> nil
-    def self.system_info_str: () -> String
+    def self.log_set: (nil, Object? user_data) -> void
+                    | (^(Integer level, String message, Object user_data) -> void, Object? user_data) -> void
 
     class Context
       include Output::Context

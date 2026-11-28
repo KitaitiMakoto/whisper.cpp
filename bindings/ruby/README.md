@@ -90,7 +90,7 @@ See [models][] page for details.
 
 ### Preparing audio file ###
 
-Currently, whisper.cpp accepts only 16-bit WAV files.
+Currently, whisper.cpp accepts only 16 kHz 16-bit PCM audio.
 
 ### Voice Activity Detection (VAD) ###
 
